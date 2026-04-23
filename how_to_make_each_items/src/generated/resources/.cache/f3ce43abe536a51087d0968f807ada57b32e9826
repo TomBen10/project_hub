@@ -1,0 +1,11 @@
+// 1.21.1	2026-02-06T18:54:53.4345648	Tags for minecraft:block mod id how_to_make_each_items
+fc9ed93496ba0eb4fbe7399410fc9db249417bbb data/how_to_make_each_items/tags/block/excavator_mineable.json
+0d009d0dabaeb6c1abb8408d5d5b1722251f11b9 data/how_to_make_each_items/tags/block/hammer_mineable.json
+fd24fa28db79c6f4de0c4dcb65da45d00a25e76e data/how_to_make_each_items/tags/block/incorrect_for_alexandrite_tool.json
+74ad36e1c9c65872e746d7c3d5c0137fc739bab8 data/how_to_make_each_items/tags/block/needs_alexandrite_tool.json
+f0051553c515a57cc4f65bdfb27491317f124d4d data/minecraft/tags/block/fences.json
+26ead1b469f5b487dede2e02268e397deb189cf2 data/minecraft/tags/block/fence_gates.json
+4d4478839960663c910c14b4747e47221344a465 data/minecraft/tags/block/mineable/pickaxe.json
+73aaa7c864e77600da2466fdf0e376949bab2c08 data/minecraft/tags/block/needs_diamond_tool.json
+30d19e1c1cd7633c1a91fa11fc6043ddad578093 data/minecraft/tags/block/needs_iron_tool.json
+14fdca1472bfe19add3e57372109fd9df718aecb data/minecraft/tags/block/walls.json

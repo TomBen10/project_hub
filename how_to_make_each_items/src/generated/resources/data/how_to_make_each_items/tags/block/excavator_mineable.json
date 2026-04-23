@@ -1,0 +1,14 @@
+{
+  "values": [
+    "#minecraft:mineable/shovel",
+    "minecraft:clay",
+    "minecraft:soul_sand",
+    "minecraft:soul_soil",
+    "minecraft:mud",
+    "minecraft:muddy_mangrove_roots",
+    "minecraft:packed_mud",
+    "minecraft:dirt_path",
+    "minecraft:snow",
+    "minecraft:snow_block"
+  ]
+}

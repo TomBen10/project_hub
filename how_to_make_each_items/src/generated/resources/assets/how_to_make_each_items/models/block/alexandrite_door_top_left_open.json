@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/door_top_left_open",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "how_to_make_each_items:block/alexandrite_door_bottom",
+    "top": "how_to_make_each_items:block/alexandrite_door_top"
+  }
+}

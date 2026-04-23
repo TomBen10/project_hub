@@ -1,0 +1,31 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Minecraft Forge run folders
+/run/
+/run-data/
+
+# Build outputs
+/build/
+/bin/
+/out/
+
+# Gradle
+.gradle/
+gradle.properties.bak
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
+*.log.gz
+
+# OS junk files
+.DS_Store
+Thumbs.db

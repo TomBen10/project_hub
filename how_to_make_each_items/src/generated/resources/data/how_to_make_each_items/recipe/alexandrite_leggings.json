@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "how_to_make_each_items:alexandrite"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "A A",
+    "A A"
+  ],
+  "result": {
+    "count": 1,
+    "id": "how_to_make_each_items:alexandrite_leggings"
+  }
+}

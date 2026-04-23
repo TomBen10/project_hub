@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "clicked=false": {
+      "model": "how_to_make_each_items:block/alexandrite_lamp_off"
+    },
+    "clicked=true": {
+      "model": "how_to_make_each_items:block/alexandrite_lamp_on"
+    }
+  }
+}
