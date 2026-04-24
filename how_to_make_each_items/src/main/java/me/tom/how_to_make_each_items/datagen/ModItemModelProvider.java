@@ -81,6 +81,11 @@ public class ModItemModelProvider extends ItemModelProvider {
         trimmedArmorItem(Moditems.ALEXANDRITE_CHESTPLATE);
         trimmedArmorItem(Moditems.ALEXANDRITE_LEGGINGS);
         trimmedArmorItem(Moditems.ALEXANDRITE_BOOTS);
+
+        //project_hub start
+        basicItem(Moditems.DIVINE_ESSENCE.get());
+        //project_hub end
+
     }
 
     // Texture color references for hammer items:

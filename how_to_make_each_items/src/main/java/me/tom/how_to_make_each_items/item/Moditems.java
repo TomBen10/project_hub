@@ -139,6 +139,11 @@ public class Moditems {
                     .attributes(PickaxeItem.createAttributes(ModToolTiers.ALEXANDRITE, 7, -3.5f))));
 
 
+    //project_hub start
+    public static final RegistryObject<Item> DIVINE_ESSENCE = ITEMS.register("divine_essence",
+            () -> new Item(new Item.Properties()));
+    //project_hub end
+
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }

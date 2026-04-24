@@ -5,6 +5,7 @@ import me.tom.how_to_make_each_items.block.ModBlocks;
 import me.tom.how_to_make_each_items.component.ModDataComponentTypes;
 import me.tom.how_to_make_each_items.item.ModCreativeModeTabs;
 import me.tom.how_to_make_each_items.item.Moditems;
+import me.tom.how_to_make_each_items.sound.ModSounds;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.food.FoodProperties;
@@ -54,6 +55,7 @@ public class How_to_make_each_items {
         ModBlocks.register(modEventBus);
 
         ModDataComponentTypes.register(modEventBus);
+        ModSounds.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

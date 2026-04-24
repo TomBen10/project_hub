@@ -15,6 +15,11 @@ public class ModTags {
         public static final TagKey<Block> HAMMER_MINEABLE = createTag("hammer_mineable");
         public static final TagKey<Block> EXCAVATOR_MINEABLE = createTag("excavator_mineable");
 
+        //project_hub start
+        public static final TagKey<Block> NEEDS_DIVINE_TOOL = createTag("needs_divine_tool");
+        public static final TagKey<Block> INCORRECT_FOR_DIVINE_TOOL = createTag("incorrect_for_divine_tool");
+        //project_hub end
+
         private static TagKey<Block> createTag(String name) {
             return BlockTags.create(ResourceLocation.fromNamespaceAndPath(How_to_make_each_items.MOD_ID, name));
         }

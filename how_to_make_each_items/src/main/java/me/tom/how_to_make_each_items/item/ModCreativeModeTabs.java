@@ -94,6 +94,16 @@ public class ModCreativeModeTabs {
 
                     }).build());
 
+    //project_hub start
+    public static final RegistryObject<CreativeModeTab> PANTHEON_TAB  = CREATIVE_MODE_TABS.register("pantheon_tab",
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(Moditems.CODING_STYLE.get()))
+                    .withTabsBefore(PROJECT_HUB_TAB.getId())
+                    .title(Component.translatable("creativetab.how_to_make_each_items.pantheon_tab"))
+                    .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(Moditems.DIVINE_ESSENCE.get());
+                    }).build());
+    //project_hub end
+
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);
     }

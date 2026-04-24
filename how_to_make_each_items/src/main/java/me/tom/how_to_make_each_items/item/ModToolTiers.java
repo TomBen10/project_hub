@@ -11,6 +11,12 @@ public class ModToolTiers {
             ModTags.Blocks.NEEDS_ALEXANDRITE_TOOL, () -> Ingredient.of(Moditems.ALEXANDRITE.get()),
             ModTags.Blocks.INCORRECT_FOR_ALEXANDRITE_TOOL);
 
+    //project_hub start
+    public static final Tier DIVINE = new ForgeTier(4000, 12, 6f, 25,
+            ModTags.Blocks.NEEDS_DIVINE_TOOL, () -> Ingredient.of(Moditems.DIVINE_ESSENCE.get()),
+            ModTags.Blocks.INCORRECT_FOR_DIVINE_TOOL);
+    //project_hub end
+
     public static final Tier WOOD = Tiers.WOOD;
     public static final Tier STONE = Tiers.STONE;
     public static final Tier IRON = Tiers.IRON;

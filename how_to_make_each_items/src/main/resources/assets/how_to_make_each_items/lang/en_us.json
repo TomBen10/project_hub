@@ -84,5 +84,11 @@
   "tooltip.how_to_make_each_items.kohlrabi": "This tastes GREAT!",
 
   "creativetab.how_to_make_each_items.projecthub_item_and_block": "Project Hub Items and Blocks",
-  "item.how_to_make_each_items.coding_style": "Coding Style"
+  "item.how_to_make_each_items.coding_style": "Coding Style",
+
+  "project_hub_start" : "project hub start",
+  "creativetab.how_to_make_each_items.pantheon_tab": "The Pantheon",
+  "item.how_to_make_each_items.divine_essence": "Divine Essence",
+  "project_hub_end" : "project hub end"
+
 }
